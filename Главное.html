@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>КодЛаб — Академия цифровых профессий «КодЛаб»</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;700;800&family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+
+<meta name="description" content="АНО ДПО «КодЛаб» — профессиональная переподготовка и повышение квалификации в Омске. Более 20 программ, очно и онлайн, диплом собственного образца. Лицензия Минобразования.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="АНО ДПО «КодЛаб»">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="КодЛаб — Академия цифровых профессий «КодЛаб»">
+<meta property="og:description" content="АНО ДПО «КодЛаб» — профессиональная переподготовка и повышение квалификации в Омске. Более 20 программ, очно и онлайн, диплом собственного образца. Лицензия Минобразования.">
+<meta property="og:url" content="https://codelab55.ru/">
+<meta property="og:image" content="https://codelab55.ru/images/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["EducationalOrganization", "LocalBusiness"], "@id": "https://codelab55.ru/#org", "name": "АНО ДПО «КодЛаб»", "alternateName": "Академия цифровых профессий «КодЛаб»", "url": "https://codelab55.ru/", "image": "https://codelab55.ru/images/og-cover.jpg", "telephone": "+7-913-970-5500", "foundingDate": "2016", "areaServed": ["Омск", "Омская область"], "address": {"@type": "PostalAddress", "streetAddress": "пр. Карла Маркса, 18, офис 401", "addressLocality": "Омск", "addressRegion": "Омская область", "addressCountry": "RU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "18:00"}]}</script>
+    <link rel="stylesheet" href="glavnoe.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="/">
+      <div class="logo-icon">КодЛаб</div>
+      <div class="logo-text">
+        <span>АНО ДПО «КодЛаб»</span>
+        <small>г. Омск — с 2016 года</small>
+      </div>
+    </a>
+    <nav>
+        <a href="/" class="active">Главная</a>
+        <a href="/courses">Курсы</a>
+
+        <a href="/about1">О компании</a>
+        <a href="/contacts">Контакты</a>
+    </nav>
+    <a href="/contacts" class="btn-ghost nav-cta" style="flex-shrink:0;font-size:13px;padding:9px 18px;border-radius:8px;">Записаться →</a>
+    <button class="burger" type="button" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobMenu" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mob-menu" id="mobMenu">
+  <a href="/">🏠 Главная</a>
+  <a href="/courses">📚 Курсы</a>
+
+  <a href="/about1">🏢 О компании</a>
+  <a href="/contacts">📍 Контакты</a>
+  <a href="/contacts" class="mob-cta">Записаться на курс →</a>
+</div>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-dots"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-tag">🎓 Лицензия на образовательную деятельность</div>
+      <h1>IT-профессии,<br>которые <em>ведут</em><br>в работу</h1>
+      <p class="hero-desc">Обучение IT-профессиям с нуля до результата в Омске. Очно и онлайн. Дипломы и удостоверения установленного образца, помощь с трудоустройством.</p>
+      <div class="hero-btns">
+        <a href="/courses" class="btn-main">Выбрать курс →</a>
+        <a href="tel:+79139705500" class="btn-ghost">📞 7 913 970 5500</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="num">8<span>+</span></div>
+          <div class="lbl">Лет работы</div>
+        </div>
+        <div class="stat">
+          <div class="num">2500<span>+</span></div>
+          <div class="lbl">Выпускников</div>
+        </div>
+        <div class="stat">
+          <div class="num">32</div>
+          <div class="lbl">IT-курса</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="cards-stack">
+        <a href="/courses" class="mini-card">
+          <div class="mini-icon" style="background:rgba(245,168,0,0.12)">💻</div>
+          <div class="mini-info">
+            <strong>Разработка</strong>
+            <span>Python, JavaScript, React</span>
+          </div>
+          <div class="mini-arr">→</div>
+        </a>
+        <a href="/courses" class="mini-card">
+          <div class="mini-icon" style="background:rgba(28,43,74,0.07)">📊</div>
+          <div class="mini-info">
+            <strong>Данные и аналитика</strong>
+            <span>SQL, Python, Data Science</span>
+          </div>
+          <div class="mini-arr">→</div>
+        </a>
+        <a href="/courses" class="mini-card">
+          <div class="mini-icon" style="background:rgba(255,100,150,0.1)">🎨</div>
+          <div class="mini-info">
+            <strong>Дизайн</strong>
+            <span>UX/UI, веб и графика</span>
+          </div>
+          <div class="mini-arr">→</div>
+        </a>
+        <a href="/kurs?course=devops" class="mini-card">
+          <div class="mini-icon" style="background:rgba(96,165,250,0.12)">☁️</div>
+          <div class="mini-info">
+            <strong>DevOps и сети</strong>
+            <span>Linux, Docker, CI/CD</span>
+          </div>
+          <div class="mini-arr">→</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-bg">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <span class="tag">О центре</span>
+        <h2 class="section-title">Надёжный партнёр<br>в развитии карьеры</h2>
+        <p class="section-sub">Помогаем освоить востребованные IT-профессии и выйти на работу в цифровой сфере. Очные и онлайн-форматы, практика на реальных проектах.</p>
+        <div class="feats">
+          <div class="feat">
+            <div class="feat-ico">📜</div>
+            <div class="feat-title">Образовательная лицензия</div>
+            <div class="feat-desc">Лицензия на ведение образовательной деятельности</div>
+          </div>
+          <div class="feat">
+            <div class="feat-ico">🎓</div>
+            <div class="feat-title">Диплом собственного образца</div>
+            <div class="feat-desc">Официальный документ о профессиональной переподготовке</div>
+          </div>
+          <div class="feat">
+            <div class="feat-ico">💻</div>
+            <div class="feat-title">Онлайн-формат</div>
+            <div class="feat-desc">Учитесь в удобное время из любого места</div>
+          </div>
+          <div class="feat">
+            <div class="feat-ico">🤝</div>
+            <div class="feat-title">Центры занятости</div>
+            <div class="feat-desc">Работаем с ЦЗН г. Омска и Омской области</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <div class="big">8+</div>
+          <div class="desc">Лет обучения IT-профессиям в Омске</div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-card gold">
+            <div class="big">2500+</div>
+            <div class="desc">Выпускников в IT-сфере</div>
+          </div>
+          <div class="stat-card mid">
+            <div class="big">32</div>
+            <div class="desc">IT-курса и направления</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="tag">Программы обучения</span>
+        <h2 class="section-title">Популярные курсы</h2>
+      </div>
+      <a href="/courses" class="btn-link">Все курсы →</a>
+    </div>
+    <div class="courses-grid">
+      <a href="/kurs?course=python-developer" class="course-card">
+        <div class="card-top" style="background:linear-gradient(135deg,#f5f7ff,#eaedfa)">
+          <div class="card-emoji">🐍</div>
+          <div class="card-badge">Хит</div>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Python-разработчик</div>
+          <div class="card-desc">Backend на Python, базы данных и API. Старт карьеры в разработке.</div>
+          <div class="card-meta"><span>📅 6–9 мес.</span><span>📜 Диплом</span></div>
+          <div class="card-action">Узнать подробнее</div>
+        </div>
+      </a>
+      <a href="/kurs?course=frontend" class="course-card">
+        <div class="card-top" style="background:linear-gradient(135deg,#fffbee,#fff3cc)">
+          <div class="card-emoji">🌐</div>
+          <div class="card-badge nb">Топ</div>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Frontend-разработчик</div>
+          <div class="card-desc">HTML, CSS, JavaScript и React. Создавайте современные интерфейсы.</div>
+          <div class="card-meta"><span>📅 4–6 мес.</span><span>📜 Диплом</span></div>
+          <div class="card-action">Узнать подробнее</div>
+        </div>
+      </a>
+      <a href="/kurs?course=ux-ui" class="course-card">
+        <div class="card-top" style="background:linear-gradient(135deg,#fff5f8,#ffe8ef)">
+          <div class="card-emoji">🎨</div>
+          <div class="card-badge pk">Дизайн</div>
+        </div>
+        <div class="card-body">
+          <div class="card-name">UX/UI-дизайнер</div>
+          <div class="card-desc">Проектирование интерфейсов в Figma, прототипы и дизайн-системы.</div>
+          <div class="card-meta"><span>📅 3–5 мес.</span><span>📜 Удостоверение</span></div>
+          <div class="card-action">Узнать подробнее</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="cta-section">
+  <div class="cta-inner">
+    <div>
+      <h2 class="cta-title">Остались вопросы?</h2>
+      <p class="cta-sub">Позвоните или оставьте заявку — ответим в течение 15 минут и поможем выбрать подходящий курс.</p>
+    </div>
+    <div class="cta-actions">
+      <a href="tel:+79139705500" class="btn-gold">📞  7 913 970 5500</a>
+      <a href="/contacts" class="btn-outline-white">Написать нам</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-about">
+      <div class="footer-logo">
+        <div class="footer-logo-icon">КодЛаб</div>
+        <div class="footer-logo-text">
+          <span>АНО ДПО «КодЛаб»</span>
+          <small>г. Омск — с 2016 года</small>
+        </div>
+      </div>
+      <p>Академия цифровых профессий «КодЛаб». Лицензия Министерства образования Омской области — бессрочная.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Разделы</h4>
+        <a href="/">Главная</a>
+        <a href="/courses">Курсы</a>
+
+        <a href="/about1">О компании</a>
+        <a href="/contacts">Контакты</a>
+    </div>
+    <div class="footer-col">
+      <h4>Курсы</h4>
+      <a href="/kurs?course=python-developer">Python-разработчик</a>
+      <a href="/kurs?course=frontend">Frontend-разработчик</a>
+      <a href="/kurs?course=data-analyst">Аналитик данных</a>
+      <a href="/kurs?course=ux-ui">UX/UI-дизайнер</a>
+      <a href="/kurs?course=qa-manual">Тестировщик QA</a>
+    </div>
+    <div class="footer-col">
+      <h4>Контакты</h4>
+      <a href="tel:+79139705500">📞 8-913-970-5500</a>
+      <a href="#">📍 пр. Карла Маркса, 18, офис 401, Омск</a>
+      <a href="#">🕐 Пн–Пт: 10:00–18:00</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2016–2026 АНО ДПО «КодЛаб». Все права защищены.</span>
+    <div class="license">Лицензия Минобразования Омской области — бессрочная</div>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+    <script src="glavnoe.js"></script>
+</body>
+</html>
